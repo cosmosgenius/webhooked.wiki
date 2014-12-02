@@ -2,13 +2,14 @@
 
 ## Models
 
-##### Apps
+##### App
 
 This model will represent the apps which are deploy-able.
 
-##### Logs
+##### Deployment-Log
 
-This model will represent the logs for the individual logs of respective app deployment.
+This model will represent the individual logs of respective app deployment.
+This may become the model for the app model.
 
 ## APIs
 

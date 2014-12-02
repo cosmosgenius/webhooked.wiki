@@ -6,26 +6,6 @@
 
 This model will represent the apps which are deploy-able.
 
-######Model structure as a JSON
-```
-{
-    id: webhooked,
-    path: "/home/me/apps/webhooked",
-    tasks: [
-        "git pull",
-        "npm install",
-        "grunt test",
-        ]
-    access_tokens : [
-            {
-                id: 1,
-                token : "FDE6784940CB49965CA2"
-                permission : "r"
-            }
-        ]
-}
-```
-
 #### Deployment-Log
 
 This model will represent the deployment log.

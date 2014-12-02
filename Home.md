@@ -1,15 +1,8 @@
 # Architecture of WebHooked
 
-## Models
+## Units
 
-#### App
-
-This model will represent the apps which are deploy-able.
-
-#### Deployment-Log
-
-This model will represent the deployment log.
-This may become the sub-model for the app model.
+#### Apps
 
 ## APIs
 

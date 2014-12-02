@@ -1,1 +1,1 @@
-Welcome to the Webhooked wiki!
+# Architecture of WebHooked

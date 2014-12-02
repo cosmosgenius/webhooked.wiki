@@ -9,7 +9,7 @@ This model will represent the apps which are deploy-able.
 ##### Deployment-Log
 
 This model will represent the individual logs of respective app deployment.
-This may become the model for the app model.
+This may become the sub-model for the app model.
 
 ## APIs
 

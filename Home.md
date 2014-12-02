@@ -3,6 +3,11 @@
 ## Units
 
 #### Apps
+* Has a name.
+* Has a single path.
+* Has tasks to be executed in an order.
+* Has previous deployment details
+* Has access token for authentication
 
 ## APIs
 

@@ -5,7 +5,8 @@
 ##### App
 
 This model will represent the apps which are deploy-able.
-Model structure as a json 
+
+######Model structure as a json :-
 ```
 {
     id: webhooked,

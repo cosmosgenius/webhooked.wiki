@@ -2,13 +2,13 @@
 
 ```
 {
-    id: webhooked,
+    name: webhooked,
     path: "/home/me/apps/webhooked",
     tasks: [
         "git pull",
         "npm install",
         "grunt test",
-        ]
+        ],
     access_tokens : [
             {
                 id: 1,
